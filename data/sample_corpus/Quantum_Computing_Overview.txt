@@ -1,0 +1,15 @@
+Quantum Computing Technical Overview & Architecture
+
+Quantum computing is a rapidly emerging technology that harnesses the laws of quantum mechanics to solve problems too complex for classical computers. 
+
+Qubits & Superposition:
+Unlike classical bits which represent either a 0 or a 1, quantum bits or qubits can exist in a superposition of states simultaneously. This property allows quantum computers to evaluate vast computational spaces in parallel.
+
+Quantum Entanglement:
+Quantum entanglement is a phenomenon where qubits become interconnected such that the quantum state of one qubit instantaneously dictates the state of another, regardless of physical distance.
+
+Error Correction & Fault Tolerance:
+Current quantum hardware operates in the Noisy Intermediate-Scale Quantum (NISQ) era. Achieving fault-tolerant quantum computing requires quantum error correction algorithms, such as surface codes, which group physical qubits into logical qubits to suppress decoherence.
+
+Applications in Cryptography:
+Shor's algorithm demonstrates that a fault-tolerant quantum computer can factorize large integers in polynomial time, posing a threat to RSA encryption. Post-Quantum Cryptography (PQC) standards are being developed by NIST to transition global security systems to lattice-based cryptography algorithms.

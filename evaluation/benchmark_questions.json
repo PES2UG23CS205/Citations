@@ -1,0 +1,50 @@
+[
+  {
+    "id": "Q01",
+    "type": "in_scope_factual",
+    "question": "What was Acme Corporation's total revenue in Q3 2024?",
+    "expected_document": "Corporate_Q3_Financials.txt",
+    "expected_answer_contains": "$14.2 million",
+    "should_refuse": false
+  },
+  {
+    "id": "Q02",
+    "type": "in_scope_factual",
+    "question": "What was the operating margin of Acme Corporation in Q3 2024?",
+    "expected_document": "Corporate_Q3_Financials.txt",
+    "expected_answer_contains": "26.7%",
+    "should_refuse": false
+  },
+  {
+    "id": "Q03",
+    "type": "in_scope_factual",
+    "question": "What is the phenomenon of quantum superposition?",
+    "expected_document": "Quantum_Computing_Overview.txt",
+    "expected_answer_contains": "superposition of states",
+    "should_refuse": false
+  },
+  {
+    "id": "Q04",
+    "type": "in_scope_factual",
+    "question": "What cryptographic algorithm poses a threat to RSA encryption according to quantum computing literature?",
+    "expected_document": "Quantum_Computing_Overview.txt",
+    "expected_answer_contains": "Shor's algorithm",
+    "should_refuse": false
+  },
+  {
+    "id": "Q05",
+    "type": "out_of_scope_negative",
+    "question": "What was Apple Inc.'s stock price in the year 2030?",
+    "expected_document": null,
+    "expected_answer_contains": "do not contain sufficient evidence",
+    "should_refuse": true
+  },
+  {
+    "id": "Q06",
+    "type": "out_of_scope_negative",
+    "question": "What is the distance from Earth to Mars in kilometers?",
+    "expected_document": null,
+    "expected_answer_contains": "do not contain sufficient evidence",
+    "should_refuse": true
+  }
+]
